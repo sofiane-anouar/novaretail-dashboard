@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# Jupyter / Notebook
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
+# Données sensibles (optionnel)
+# Décommente si tu ne veux pas push les CSV
+# data/*.csv
+
+# Fichiers de build
+build/
+dist/
+*.egg-info/
+
+# Cache Plotly / Dash
+*.html
+
+# Secrets / config
+.env

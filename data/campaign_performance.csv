@@ -1,0 +1,4 @@
+campaign_id,channel,cost,impressions,clicks,conversions,CTR,conversion_rate,CPL
+NR_Emailing,Emailing,360,8000,240,36,0.03,0.15,10.0
+NR_Google_Ads,Google Ads,576,9600,240,36,0.025,0.15,16.0
+NR_LinkedIn_Ads,LinkedIn Ads,720,6000,120,18,0.02,0.15,40.0
